@@ -140,33 +140,5 @@ seeds = ["tienda", owner]
 
 Esto asegura que cada propietario tenga su propia tienda única.
 
-🚀 Cómo ejecutar el proyecto
-1️⃣ Instalar dependencias
-
-Instalar Solana CLI
-
-sh -c "$(curl -sSfL https://release.solana.com/stable/install)"
-
-Instalar Anchor
-
-cargo install --git https://github.com/coral-xyz/anchor anchor-cli --locked
-2️⃣ Compilar el programa
-anchor build
-3️⃣ Desplegar en localnet
-anchor localnet
-
-En otra terminal:
-
-anchor deploy
-📊 Límite del inventario
-
-El contrato permite hasta:
-
-20 instrumentos por tienda
-
-Esto está definido en:
-
-#[max_len(20)]
-pub instrumentos: Vec<Instrumento>
 Gracias por leer!!
 By Blade971
