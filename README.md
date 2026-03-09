@@ -16,7 +16,7 @@ Consultar el inventario
 
 Todo el inventario queda almacenado en una cuenta PDA en la blockchain de Solana.
 
-📦 Tecnologías utilizadas
+Tecnologías utilizadas
 
 Rust
 
@@ -24,9 +24,9 @@ Anchor Framework
 
 Solana Blockchain
 
-⚙️ Funcionalidades del programa
+Funcionalidades del programa
 
-1️⃣ Crear tienda
+1. Crear tienda
 
 Permite crear una tienda asociada a un owner (propietario).
 
@@ -43,7 +43,7 @@ crear_tienda(nombre: String)
 Ejemplo:
 
 "Mi tienda musical"
-🎹 Agregar instrumento
+Agregar instrumento
 
 Permite agregar un instrumento al inventario de la tienda.
 
@@ -70,7 +70,7 @@ Marca: Fender
 Modelo: Stratocaster
 Precio: 1500
 Stock: true
-❌ Eliminar instrumento
+Eliminar instrumento
 
 Permite eliminar un instrumento del inventario usando su modelo.
 
@@ -79,7 +79,7 @@ eliminar_instrumento(modelo: String)
 Si el instrumento no existe se lanza un error:
 
 InstrumentoNoEncontrado
-🔄 Cambiar disponibilidad
+Cambiar disponibilidad
 
 Cambia el estado de disponibilidad en stock de un instrumento.
 
@@ -91,7 +91,7 @@ o
 
 false → true
 cambiar_disponibilidad(modelo: String)
-📋 Ver instrumentos
+Ver instrumentos
 
 Permite visualizar todos los instrumentos registrados en la tienda.
 
@@ -104,7 +104,7 @@ Listado de instrumentos en la tienda 'Mi tienda musical':
 #1: Fender Stratocaster | Precio: 1500 | Stock: true
 #2: Gibson Les Paul | Precio: 2200 | Stock: false
 ver_instrumentos()
-🗂️ Estructura de datos
+Estructura de datos
 TiendaInstrumentos
 
 Cuenta principal que almacena toda la información.
@@ -124,7 +124,7 @@ pub struct Instrumento {
     pub precio: u64,
     pub en_stock: bool,
 }
-🔐 Seguridad
+Seguridad
 
 Las operaciones de modificación requieren que el owner firme la transacción.
 
@@ -132,7 +132,7 @@ Las operaciones de modificación requieren que el owner firme la transacción.
 
 Esto evita que otros usuarios puedan modificar la tienda.
 
-📁 PDA utilizada
+PDA utilizada
 
 La tienda se guarda en una Program Derived Address (PDA) usando:
 
